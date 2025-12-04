@@ -1,0 +1,70 @@
+body {
+    text-align: center;
+}
+
+.box {
+    height: 150px;
+    width: 150px;
+    border-radius: 15%;
+    border: 5px solid rgba(4, 3, 3, 0.616);
+    margin: 1.8rem;
+}
+
+.box-container {
+    display: flex;
+    justify-content: center;
+
+}
+
+.orange {
+    background-color: rgb(248, 132, 87);
+}
+
+.blue {
+    background-color: lightblue;
+}
+
+.green {
+    background-color: lightgreen;
+}
+
+.yellow {
+    background-color: rgb(247, 247, 100);
+}
+
+.flash {
+    background-color: black;
+    box-shadow: 15px 15px 15px rgba(0, 0, 0, 0.632);
+}
+
+.userFlash {
+    background-color: rgb(75, 3, 158);
+}
+
+span {
+    font-weight: bolder;
+    font-size: larger;
+}
+
+.disabledbutton {
+    pointer-events: none;
+}
+
+.warn {
+    color: red;
+}
+
+.restart-button {
+    padding: 12px 18px;
+    font-size: 13px;
+    color: white;
+    background-color: #28a745;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.restart-button:hover {
+    background-color: #218838;
+}
